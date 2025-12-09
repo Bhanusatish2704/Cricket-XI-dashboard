@@ -9,6 +9,4 @@ Engineered DAX (Data Analysis Expressions) measures to calculate complex KPIs su
 
 Designed a user-friendly and visually compelling dashboard to compare players across different metrics, making the team selection process data-driven and transparent.
 
-(Optional: If this was part of a challenge, you can add): Completed as a part of the Codebasics resume project challenge.
-
 Tech Stack Used: Power BI, DAX
